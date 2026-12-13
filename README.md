@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Отдельный Node.js-сервис передачи медиапотоков для Genopoisk. Развёртывается независимо; рабочие инструкции и ограничения приведены ниже.
+
+**EN.** Standalone Node.js media streaming service for Genopoisk. Independently deployed; see the original deployment instructions and limitations below.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/genopoisk-media)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # genopoisk-media — видео-прокси Genopoisk для Render
 
 Выносит стриминговый прокси `/api/media` с Vercel (лимит Fast Origin Transfer
