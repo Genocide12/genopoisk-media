@@ -1,3 +1,28 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="Genopoisk Media — project cover" width="100%"></p>
+
+# Genopoisk Media
+
+[Русский](#русский) · [English](#english) · [Releases](https://github.com/Genocide12/genopoisk-media/releases) · [Issues](https://github.com/Genocide12/genopoisk-media/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Отдельный Node.js-сервис передачи медиапотоков для Genopoisk. Развёртывается независимо; рабочие инструкции и ограничения приведены ниже.
+
+> Исторический репозиторий семейства: [Filmotiv](https://github.com/Genocide12/Filmotiv). Для новых изменений используйте основной проект. Существующее развёртывание сохранено до проверки миграции.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Standalone Node.js media streaming service for Genopoisk. Independently deployed; see the original deployment instructions and limitations below.
+
+> Historical family repository: [Filmotiv](https://github.com/Genocide12/Filmotiv). Use the canonical project for new work. Existing deployment is retained pending migration checks.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 

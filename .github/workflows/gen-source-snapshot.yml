@@ -1,0 +1,29 @@
+name: GEN source snapshot
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gen-source-snapshot.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gen-source-snapshot
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Publish one source snapshot (not a stable release)
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG=snapshot-2026-12-13
+          if gh release view "$TAG" --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo "Snapshot already exists; unchanged."
+            exit 0
+          fi
+          gh release create "$TAG" --repo "$GH_REPO" --target "$GITHUB_SHA" --prerelease --latest=false --title "Source snapshot · 2026-12-13" --notes "RU: Снимок исходников и документации. Не является подтверждением готовности всех функций. EN: Source and documentation snapshot; functionality is not certified. Existing stable releases are unchanged. GitHub provides source ZIP and tar.gz automatically."
